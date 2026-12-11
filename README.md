@@ -19,15 +19,15 @@ It was designed as a production-style application to demonstrate practical front
 
 ### 🌐 Frontend
 
-https://techstore-pro-two.vercel.app/
+Add your frontend deployment URL here.
 
 ### ⚙️ Backend API
 
-https://techstore-pro-zonk.onrender.com
+Add your backend API URL here.
 
 ### 💻 GitHub Repository
 
-https://github.com/JohnkayFundz/techstore-pro
+Add your GitHub repository URL here.
 
 ---
 
@@ -269,7 +269,7 @@ techstore-pro/
 ## 1. Clone the repository
 
 ```bash
-git clone https://github.com/JohnkayFundz/techstore-pro.git
+git clone YOUR_REPOSITORY_URL
 ```
 
 ```bash
@@ -416,13 +416,13 @@ admin
 
 **Vercel**
 
-https://techstore-pro-two.vercel.app/
+Add your frontend deployment URL here.
 
 ### Backend
 
 **Render**
 
-https://techstore-pro-zonk.onrender.com
+Add your backend API URL here.
 
 ### Database
 
@@ -473,43 +473,25 @@ The following features are planned for future versions:
 
 ---
 
-# 👨‍💻 Developer
+# 👨‍💻 Maintainer
 
-## John Kalumba
-
-**Frontend Developer | React & JavaScript**
-
-I build modern web applications with a focus on clean user interfaces, practical functionality, and full-stack development.
-
-### Technical Skills
-
-* React
-* JavaScript
-* HTML5
-* CSS3
-* Node.js
-* Express.js
-* MongoDB
-* REST APIs
-* Git & GitHub
-* Vite
-* JWT Authentication
+Add your name and profile details here.
 
 ---
 
-# 🌐 Links
+# 🌐 Project Links
 
-### Portfolio
+### Frontend
 
-https://johnkayfundz.github.io/
+Add your frontend URL here.
 
-### GitHub
+### Backend API
 
-https://github.com/JohnkayFundz
+Add your backend API URL here.
 
-### TechStore Pro
+### GitHub Repository
 
-https://techstore-pro-two.vercel.app/
+Add your repository URL here.
 
 ---
 
